@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Glam Gloves</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="wrapper">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header>
+      <a href="index.html" class="logo"><img src="images/logo.png" alt="Glam Gloves home" width="100" height="80"></a>
+      <p class="site-title">Glam Gloves</p>
+      <a class="button header-button" href="signup.html">Email Signup</a>
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="custom-gloves.html">Custom Gloves</a>
+        <a href="stock-gloves.html">Stock Gloves</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <main id="main" tabindex="-1">
+      <section class="panel content-panel">
+        <h1>Contact &amp; Glove Questions</h1>
+        <p>Have questions about choosing a model or customizing a glove? Start with these common questions.</p>
+        <h2>Frequently Asked Questions</h2>
+        <h3>Which glove model should I pick?</h3>
+        <p>Start with your playing position. Infielders often prefer a smaller glove, outfielders a longer glove, and pitchers may prefer a closed web. Fit and comfort matter, too.</p>
+        <h3>Can I choose my own colors?</h3>
+        <p>Yes, the glove builder lets you choose separate leather and lace colors for your design preview.</p>
+        <h3>Can I place a real order?</h3>
+        <p>Not through this student project. You can explore the demo cart, but purchases and payment processing are not enabled.</p>
+        <h2>Send a Question (Demo)</h2>
+        <form id="contact-form">
+          <label for="topic">Question topic</label>
+          <select id="topic"><option>Glove models and sizing</option><option>Customization options</option><option>Stock glove designs</option></select>
+          <label for="question">Your question (required)</label>
+          <textarea id="question" rows="4" required></textarea>
+          <p class="small">Use a sample question. This demo does not send or store messages.</p>
+          <button class="button" type="submit">Preview Submission</button>
+          <p class="status-message" id="contact-status" role="status"></p>
+        </form>
+      </section>
+      <section class="panel callout"><h2>Stay Updated</h2><p>Visit the email signup to explore the newsletter experience.</p><a class="button" href="signup.html">Email Signup</a></section>
+    </main>
+    <footer>
+      <p>Copyright &copy; 2026 Glam Gloves | <a href="contact.html">Contact</a> | <a href="signup.html">Email Signup</a> | <a href="cart.html">Cart</a></p>
+    </footer>
+</div>
+<script src="js/glove-builder.js"></script>
+</body>
+</html>
